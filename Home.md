@@ -1,4 +1,7 @@
 # Easy App Tutorial based on React and Redux
+
+Here is the output of the tutorial we are going to create: [Easy-React-Redux](https://ariffira.github.io/easy-react-redux/)
+
 ### Initial Steps:
 **1. Node js intallation:**
 
@@ -550,6 +553,8 @@ Lets Make another component beside Posts `src/components/postForm.js` which can 
 > https://reactstrap.github.io/
 
 > https://jsonplaceholder.typicode.com/
+
+
 
 
 
